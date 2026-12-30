@@ -1,5 +1,5 @@
 context:
-  version: "2.5.0"
+  version: "2.6.0"
 
 package:
   name: ycleptic
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/y/ycleptic/ycleptic-${{ version }}.tar.gz
-  sha256: be6757675e38923f38f7f15eae74e68d3b244bd01247c50cb8cbc45f99aeedc9
+  sha256: 09964b1dcae0def70b15f2260f752bea3a134dad1b124c44cf448c0a3ecadf17
 
 build:
   noarch: python
